@@ -16,13 +16,13 @@ Tasks are stored persistently in a text file (`tasks.txt`), so they remain avail
 ---
 
 ## 📂 Project Structure
-java-task-manager/
-│ 
-├── Main.java # Entry point of the application 
-├── Task.java # Represents a single task (id, description, status) 
-├── TaskManager.java # Handles task operations (add, list, delete) 
-├── tasks.txt # Stores tasks persistently 
-└── README.md # Project documentation
+java-task-manager/  
+│   
+├── Main.java # Entry point of the application   
+├── Task.java # Represents a single task (id, description, status)   
+├── TaskManager.java # Handles task operations (add, list, delete)   
+├── tasks.txt # Stores tasks persistently   
+└── README.md # Project documentation  
 
 ---
 
